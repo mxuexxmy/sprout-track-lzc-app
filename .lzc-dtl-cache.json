@@ -1,0 +1,30 @@
+{
+  "name": "Sprout Track",
+  "package": "xyz.mxue.app.sprouttrack",
+  "description": "追踪婴儿尿布、喂食、小睡、吸奶和其他活动",
+  "homepage": "https://github.com/Oak-and-Sprout/sprout-track",
+  "author": "Oak-and-Sprout",
+  "app_features": [],
+  "subdomain": "sprouttrack",
+  "version": "0.0.1",
+  "iconPath": "icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "sprouttrack_3000_3000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_sprouttrack_sprout-track_0.94.24x64": {
+    "originalImage": "sprouttrack/sprout-track:0.94.24x64",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/sprouttrack/sprout-track:8370521c13d3c3ee",
+    "timestamp": "2025-09-05T14:57:42.781Z"
+  },
+  "sprouttrack_volume_/db_action": "emptyDir",
+  "sprouttrack_volume_/db_location": "app_data"
+}

@@ -1,0 +1,10 @@
+services:
+  sprouttrack:
+    image: sprouttrack/sprout-track:0.94.24x64
+    container_name: sprout-track
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./db-data:/db
+    environment:
+      - NODE_ENV=production

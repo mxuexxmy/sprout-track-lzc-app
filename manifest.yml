@@ -1,0 +1,23 @@
+lzc-sdk-version: "0.1"
+name: Sprout Track
+package: xyz.mxue.app.sprouttrack
+version: 0.0.1
+description: 追踪婴儿尿布、喂食、小睡、吸奶和其他活动
+homepage: https://github.com/Oak-and-Sprout/sprout-track
+author: Oak-and-Sprout
+application:
+  subdomain: sprouttrack
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://sprouttrack.xyz.mxue.app.sprouttrack.lzcapp:3000/
+services:
+  sprouttrack:
+    image: registry.lazycat.cloud/mxuexxmy/sprouttrack/sprout-track:8370521c13d3c3ee
+    environment:
+      - NODE_ENV=production
+    binds:
+      - /lzcapp/var/db:/db
